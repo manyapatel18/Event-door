@@ -1,0 +1,105 @@
+.footer {
+    background: #0a3450;
+    color: #dbe7f2;
+    padding: 64px 0 24px;
+    font-family: "Inter", "Segoe UI", sans-serif;
+}
+
+.footer-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 24px;
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr 1.2fr;
+    gap: 48px;
+}
+
+/* Brand */
+.footer-brand {
+    max-width: 360px;
+}
+
+.footer-logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 16px;
+}
+
+.logo-icon {
+    width: 36px;
+    height: 36px;
+    background-color: #f7c948;
+    color: #0a3450;
+    font-weight: 800;
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.logo-text {
+    font-size: 20px;
+    font-weight: 700;
+    color: #ffffff;
+}
+
+.footer-description {
+    font-size: 14px;
+    line-height: 1.6;
+    color: #cfe3f4;
+}
+
+/* Columns */
+.footer-column h4 {
+    font-size: 16px;
+    font-weight: 600;
+    margin-bottom: 16px;
+    color: #ffffff;
+}
+
+.footer-column ul {
+    list-style: none;
+    padding: 0;
+}
+
+.footer-column li {
+    font-size: 14px;
+    margin-bottom: 12px;
+    cursor: pointer;
+    color: #cfe3f4;
+    transition: color 0.2s ease;
+}
+
+.footer-column li:hover {
+    color: #f7c948;
+}
+
+/* Contact */
+.footer-contact li {
+    cursor: default;
+}
+
+/* Bottom */
+.footer-bottom {
+    margin-top: 48px;
+    padding-top: 16px;
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+    text-align: center;
+    font-size: 13px;
+    color: #cfe3f4;
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+    .footer-container {
+        grid-template-columns: 1fr 1fr;
+        gap: 32px;
+    }
+}
+
+@media (max-width: 500px) {
+    .footer-container {
+        grid-template-columns: 1fr;
+    }
+}
